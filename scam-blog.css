@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081629;
+    color: white;
+}
+
+/* Navigation */
+nav {
+    background: #102744;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #00d9ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+/* Blog Content */
+.blog-content {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #142b4a;
+    border: 1px solid #00d9ff;
+    border-radius: 12px;
+}
+
+.blog-content h1 {
+    color: #00d9ff;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.blog-content .date {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.blog-content h2 {
+    color: #00d9ff;
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+.blog-content p,
+.blog-content li {
+    color: #eeeeee;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.blog-content ul {
+    padding-left: 25px;
+}
+
+/* Buttons */
+.back-btn {
+    display: inline-block;
+    margin-top: 30px;
+    margin-right: 10px;
+    padding: 12px 20px;
+    background: #00d9ff;
+    color: #081629;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #102744;
+    color: #cccccc;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    .blog-content {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .blog-content h1 {
+        font-size: 28px;
+    }
+}

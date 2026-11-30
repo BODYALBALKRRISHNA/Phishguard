@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #061629;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #0a2545;
+    border-bottom: 1px solid #00c8ff;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #00c8ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00c8ff;
+}
+
+/* HERO */
+
+.scams-hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #0a2545, #061629);
+}
+
+.scams-hero h1 {
+    color: #00c8ff;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.scams-hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #00c8ff;
+    color: #061629;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* SCAM CARDS */
+
+.scams-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 45px 20px;
+}
+
+.scam-card {
+    width: 300px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid #00c8ff;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.scam-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 5px 20px rgba(0, 200, 255, 0.2);
+}
+
+.scam-card h2 {
+    color: #00c8ff;
+    margin-bottom: 15px;
+}
+
+.scam-card p {
+    color: white;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.scam-card h3 {
+    color: #00c8ff;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0a2545;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px;
+    border-top: 1px solid #00c8ff;
+}
+
+.footer h3 {
+    color: #00c8ff;
+}
+
+.footer p {
+    color: white;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .scams-hero h1 {
+        font-size: 30px;
+    }
+
+    .scam-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
